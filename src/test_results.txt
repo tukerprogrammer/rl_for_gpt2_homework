@@ -1,0 +1,17 @@
+GRPO-Binary CPU test result
+Command:
+  PYTHONPATH=/path/to/project python -m unittest -v test_sonnet_grpo
+
+Result:
+  5 tests passed
+
+Coverage:
+  - per-group normalized advantages for mixed and zero-variance groups
+  - grouped rollout ordering and prompt-prefix preservation
+  - rollout/reference log-probability consistency
+  - actor update while frozen reference remains unchanged
+  - no Critic / no Value Head in the GRPO training checkpoint
+  - mocked end-to-end training, CSV/JSON logging, and SFT-compatible checkpoints
+
+Note: the end-to-end training test uses a tiny mock policy on CPU. It does not
+replace a real training run with the user's GPT-2 checkpoint or RTX 3060.
